@@ -1,0 +1,43 @@
+
+
+p{
+    text-align: center;
+    color: aliceblue;
+    margin-left: 200px;
+    margin-right: 200px;
+    font-family: "Cinzel", cursive;
+}
+
+#red{
+    color: brown;
+}
+
+
+h1 {
+    margin-top: 80px;
+    
+    text-align: center;
+    color: aliceblue;
+    font-family: "Cinzel", cursive;font-family: "Cinzel", cursive;
+}
+
+#voltar {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 100px; /* ajuste o tamanho */
+}
+body{
+    background-color: black;
+}
+
+.video-hover {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+}
+
+.video-hover:hover {
+    transform: scale(1.08);
+    filter: brightness(1.15);
+}
